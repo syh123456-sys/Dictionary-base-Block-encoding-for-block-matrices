@@ -1,3 +1,0 @@
-numpy==2.3.5
-qiskit==2.4.2
-qiskit-aer==0.18.4
