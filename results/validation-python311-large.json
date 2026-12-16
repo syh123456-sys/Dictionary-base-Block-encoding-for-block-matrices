@@ -1,0 +1,120 @@
+{
+  "hamiltonian_convention": {
+    "split": "A = H1 + i H2",
+    "H2": "(A - A_dagger) / (2 i)",
+    "target": "H = H1 ⊗ D_mu - H2 ⊗ I"
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.11.18",
+    "numpy": "2.3.5",
+    "qiskit": "2.4.2",
+    "aer": "0.18.4",
+    "aer_threads": 2,
+    "simulator": "Aer CPU statevector, double precision"
+  },
+  "parameters": {
+    "wave-large": {
+      "n_x": 8,
+      "n_xi": 16,
+      "length_x": 1.0,
+      "c": 1.0,
+      "length": 1.0
+    }
+  },
+  "experiments": [
+    {
+      "case": "wave-large",
+      "protocol": "norm",
+      "physical_dimension": 256,
+      "logical_dimension": 256,
+      "nonzero_blocks": 44,
+      "keys": 4,
+      "key_qubits": 2,
+      "block_index_qubits": 4,
+      "fourier_qubits": 4,
+      "alpha": 979.8161871779753,
+      "hamiltonian_spectral_norm": 756.1233776764386,
+      "alpha_over_spectral_norm": 1.2958416788923297,
+      "entrywise_l1": 92076.78309062027,
+      "alpha_over_entrywise_l1": 0.010641294735651856,
+      "full_qubits": 17,
+      "ancilla_qubits": 9,
+      "sector_qubits": 13,
+      "position_bits": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "rotation_controls": 6,
+      "rotation_controls_with_fourier": 10,
+      "logical_operations": 1738,
+      "logical_depth": 788,
+      "verification": "sectors",
+      "verified_columns": 256,
+      "full_circuit_columns": [
+        0,
+        136,
+        255
+      ],
+      "full_circuit_column_count": 3,
+      "max_abs_error": 5.019559591980757e-16,
+      "relative_max_abs_error": 1.2573977243554388e-15,
+      "frobenius_error": 2.839868757790392e-15,
+      "spectral_error": 6.207305573109419e-16,
+      "unscaled_spectral_error": 6.082018479292668e-13,
+      "max_padding_amplitude": 0.0,
+      "max_full_circuit_reference_error": 6.704925035140889e-16,
+      "max_full_vs_sector_error": 6.442436961877095e-16,
+      "atol": 1e-10,
+      "passed": true,
+      "elapsed_seconds": 16.562894149000385
+    },
+    {
+      "case": "wave-large",
+      "protocol": "block",
+      "physical_dimension": 256,
+      "logical_dimension": 256,
+      "nonzero_blocks": 44,
+      "keys": 8,
+      "key_qubits": 3,
+      "block_index_qubits": 4,
+      "fourier_qubits": 4,
+      "alpha": 1959.6323743559506,
+      "hamiltonian_spectral_norm": 756.1233776764386,
+      "alpha_over_spectral_norm": 2.5916833577846594,
+      "entrywise_l1": 92076.78309062027,
+      "alpha_over_entrywise_l1": 0.021282589471303712,
+      "full_qubits": 13,
+      "ancilla_qubits": 5,
+      "sector_qubits": 9,
+      "position_bits": [],
+      "rotation_controls": 3,
+      "rotation_controls_with_fourier": 7,
+      "logical_operations": 1601,
+      "logical_depth": 530,
+      "verification": "sectors",
+      "verified_columns": 256,
+      "full_circuit_columns": [
+        0,
+        136,
+        255
+      ],
+      "full_circuit_column_count": 3,
+      "max_abs_error": 9.819209125020507e-17,
+      "relative_max_abs_error": 4.919416129054805e-16,
+      "frobenius_error": 9.199659165001689e-16,
+      "spectral_error": 1.6344281608318894e-16,
+      "unscaled_spectral_error": 3.2028783375252246e-13,
+      "max_padding_amplitude": 0.0,
+      "max_full_circuit_reference_error": 2.211279171173759e-16,
+      "max_full_vs_sector_error": 1.8542076143962483e-16,
+      "atol": 1e-10,
+      "passed": true,
+      "elapsed_seconds": 7.42303371800017
+    }
+  ]
+}
